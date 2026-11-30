@@ -1,36 +1,7 @@
-# LAN Party Launcher v0.48.29
+# LAN Party Launcher v0.48.30
 
 ## Changes
 
-- Move GameSpy view, Compact rows and Fleet administration to Settings (#373 #374 #381)
-- Move GameSpy view, density and fleet specs to Settings; add Settings GameSpy spec (#373 #374 #381)
-- Move the WoW and Services specs' view switches to Settings; tidy the GameSpy section (#373 #374 #381)
-- Keep Settings requests one-shot across Back and let Back leave radios and switches (#373 #374 #381)
-- Expand grouped games as sub-rows in the Library table (#378)
-- Update Library specs and the D3 note for table sub-rows (#378)
-- List every version as a table sub-row, stripe by group and stop grid auto-open clearing table groups (#378 review)
-- Name same-titled table editions by platform, show one progress bar per install and tint sub-rows (#378 review 2)
-- Bundle original GOG product icons for 36 more catalogue games via a re-runnable fetch script (#375)
-- Add a Playwright check that GOG icons render and fan remakes stay unavailable (#375)
-- Guard curated icons, use JJ2 The Secret Files and drop the upscaled 256 px frame from GOG icons (#375)
-- Add a film-to-franchise map to the shared bot roster (#379 #380)
-- Show the bot roster as one grouped, sortable table with a Playing now strip (#379 #380)
-- Cover the roster table, grouping, sorting and Playing now in the launcher specs (#379 #380)
-- Let expanded roster details wrap instead of inheriting the rows' nowrap (#379 #380)
-- Place renamed-server bots, age out Wizard Wars hosts, and keep Beige Box bot names readable (#379 #380)
-- Time Wizard Wars hosts from when this computer receives them and count unplaced bots per game (#379 #380)
-- Stamp each Wizard Wars read on arrival, judge citizens activity on the dashboard's clock, and ignore stale server rows in Playing now (#379 #380)
-- Colour the KDE title bar from the current look through a per-window KWin colour scheme (#372)
-- Add a life-size bookshelf, near-miss box aliases and generated spines (#376)
-- Pull the box off the shelf: it flies out, floats over the Library and turns from the keyboard (#377)
-- Catch the floating viewer up on keys pressed during the flight, and dim above the Library's own layers (#377)
-- Review round 1 for the floating box and generated fronts: results in the panel, header surfaces above it, title bands, viewer retry (#376 #377)
-- Review round 2 for the floating box: a box going back never closes the next one, pending and warning notes in the panel, partial-scan retry (#377)
-- Review round 3 for the floating box: survives StrictMode's double effects, no scan alarm for files the archive never had, an inert panel while it goes back (#377)
-- Drop the table badge tooltip that covered the first sub-row (#378 smoke)
-- Native smoke fixes for the floating box: the viewer paints the look's background on a spotlight card, fills the stage at the CSS box's size, reads the top face upright; a clean 3D chain; no spine tooltip while floating (#377)
-- Give each Settings round trip in the GameSpy specs its own time budget (#373 #374 #381)
-- Drop the signed-out GameSpy settings spec: signed-out sessions only see Sign in (#373 #374 #381)
-- Memoise the roster table, treat an unreachable dashboard as offline in Playing now, and fix the unreachable roster spec (#379 #380)
-- Count only the Bots page's own citizens reads in the Playing now spec (#379 #380)
-- Switch views and Compact rows through Settings in the Status width spec (#373 #370)
+- Link WoW Forever items in chat as [Item Name] with in-game tooltips
+- Keep a pinned WoW item tooltip clear of its link
+- Keep WoW item tooltips inside short windows
