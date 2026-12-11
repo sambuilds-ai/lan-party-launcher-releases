@@ -1,11 +1,45 @@
-# LAN Party Launcher v0.49.2
+# LAN Party Launcher v0.49.3
 
 ## Changes
 
-- cloud saves spec opens the full dialog from the details rail (#500 #499)
-- Launcher logs say the address it really bound and what the updater compared
-- Details rail caps its cover box so a tall cover never hides the title or facts (#499)
-- Connect Spotify looks disabled while Spotify isn't set up, and says why (#463)
-- Cloud saves: turn on DevilutionX (diablo-1) now its save folder is confirmed (#500)
-- Cloud saves import never overwrites a different hero; refuse .sv into DevilutionX and renamed stashes (#500)
-- Cloud saves on Windows: DevilutionX folder from the roaming AppData, and a running game is seen by name (#500)
+- exclude reset listeners from latency samples (#466)
+- Cloud saves: no double period after a p.m. time; refused target radio keeps its size (#558)
+- Library fit check: text stays inside its controls in every look (#588)
+- Close presence with voice when the app exits; queue whole voice cues before playing (#528 #529)
+- Cloud saves spec: refused target radio size and first-line alignment (#558)
+- Game Frame popups open in the side columns; compact soundboard; snap card; voice panel first (#533 #530 #476 #479) WIP
+- long-name chat repro spec (#566)
+- Game Frame spec: new default left column order; popups in the side columns (#533 #530 #476 #479)
+- Soundboard popup unit fixture: stub the game frame store the soundboard now reads (#530)
+- Keep the TechNoir icon current at every size and refresh desktop caches (#512 #465)
+- Leave voice and go offline when the app is ended by a signal (#528)
+- read pasted clipboard images natively for chat (#532)
+- actions fit their cards; no Get games button; light bulb feedback (#588 #494 #570)
+- Header gear opens all settings; GameSpy loses View options (#548)
+- Give chat names the room they need (#566)
+- Paste a screenshot into desktop chat (#532)
+- Soundboard volume in the Soundboard window (#569)
+- Docs and comments: no Get games or View options buttons (#494 #548)
+- Cloud saves spec: pick the refused target's label by its reason (#558)
+- Merge build/lpcb-a (#530 compact soundboard) into lane C
+- Long-name spec: the activity only has to give way when the row is short (#566)
+- Clamped voice names get their title in WebKit too (#566)
+- Library fit check covers action controls, not page titles (#588)
+- Game Frame popovers: cap the alias popover and menus to their column's width, then keep them inside it (#533)
+- Close restarts and updates through the coordinated exit; latch realtime on shutdown (#528 review)
+- Merge branch 'build/lpcb-a' into build/lpcb-c
+- Voice names stay one line with their full name as the title (#566)
+- Keep native DOS saves, settings and scores across cart updates (#520)
+- Game Frame: keep the right column's first panel controls clear of the top-edge close (#533)
+- Name the shutdown latch so the overlay shutdown-order test still guards it (#528 review)
+- Refuse pasted images over 8K before copying their pixels (#532 review)
+- Refuse to update a running game and to launch one mid-update (#520)
+- Check for a running game before staging an update, too (#520)
+- Others' soundboard effects play at your soundboard volume on Linux (#569 review)
+- Merge branch 'build/lpcb-b' into build/lpcb-rc
+- Merge branch 'build/lpcb-c' into build/lpcb-rc
+- Merge branch 'build/lpcb-d' into build/lpcb-rc
+- Merge branch 'build/lpcb-f' into build/lpcb-rc
+- Merge branch 'build/lpcb-g' into build/lpcb-rc
+- Header fits one row at 900 px with the Settings gear; specs follow bars -> gear -> account (#548)
+- Merge branch 'build/lpcb-b' into build/lpcb-rc
