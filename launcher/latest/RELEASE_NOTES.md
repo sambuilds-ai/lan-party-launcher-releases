@@ -1,8 +1,7 @@
-# LAN Party Launcher v0.49.5
+# LAN Party Launcher v0.49.6
 
 ## Changes
 
-- Apply Online/Away/Busy picks at once and only speak up if the server refuses (#1052)
-- Wait for the silent availability confirmation in the Chat presence spec (#1052)
-- TechNoir Connection status: readable lines with state dots, Outrun colours, and an admin list of who is connected from a PC or phone (#1051)
-- Send presence picks one at a time, revert to the latest server value, and count only checked links (#1052 #1051 review)
+- Show, copy and change saved-login passwords in the Linux app (#624)
+- WoW Buddy: the game's dungeon maps, bosses with loot, quest starts and class loot (#477 #537 #538)
+- WoW Buddy: open The Barrens and other overlapped zones where you click them (#478)
