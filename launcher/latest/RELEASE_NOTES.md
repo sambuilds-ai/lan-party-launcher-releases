@@ -1,6 +1,6 @@
-# LAN Party Launcher v0.49.8
+# LAN Party Launcher v0.49.9
 
 ## Changes
 
-- Hand the Battle.net realm to Diablo II and the other classic clients on desktop Library Play
-- Integrate the reviewed launcher with the shipped shared TV contract and desktop game helpers
+- Add native DOSBox carts for 15 DOS games with saved games and pad support (#493 #518 #522 #655)
+- Add SimCity 2000/3000/4, The Ur-Quan Masters and native Armagetron carts (#505 #552 #654)
