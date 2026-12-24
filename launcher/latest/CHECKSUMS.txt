@@ -1,6 +1,6 @@
-7f1dc4b01fd6fcd726594b5064235f261bb8c4caf7d00dbb0328778d14dad448  LAN-Party-Launcher-Setup-v0.49.9.exe
-dc746b426da9e4c42c6c766e0191775365cd0b6c760c022e08902536a40cf83e  MANIFEST.txt
+6779257ff4f9d36bef800cafb34fc1b73cb414fba8d3a294eb9fc83e3eca86e8  LAN-Party-Launcher-Setup-v0.50.0.exe
+bd96210d7336ab9fe51ed8407705c558251aac8c3fdca5f0316945030183344e  MANIFEST.txt
 8427b1fc58ec707813e5c0a51eb5d69397bb333250a7b891be4d3b123f1e0f1c  WebView2Loader.dll
-a8604518f7d0c819efa16b8a80a4444f8fe1d2f4946aff5f4715aa171e063748  lan-party-launcher-v0.49.9-linux-x86_64.contents.sha256
-de41cff91014e9da4d8d14bbda6206aa09a26a2e8800b9bbbb6aa8a7db0114f5  lan-party-launcher-v0.49.9-linux-x86_64.tar.gz
-2ef152518de870d8bb293ac4b4d5f6da99cd3c365ccad96cb5cefc13509fad52  lan-party-launcher-v0.49.9.exe
+4e106bab079ec93ddcb9c3f649db3cb47478e65a4ba87a327c8878b21406b078  lan-party-launcher-v0.50.0-linux-x86_64.contents.sha256
+894dbd0f7a07bf027b8cf8ed9bd45bc2d4829e80bd6133cd8b8196fc09f9635c  lan-party-launcher-v0.50.0-linux-x86_64.tar.gz
+627a8a901124f253c636ec29c72b1b3284982db96eb817f08076dfc55b3930df  lan-party-launcher-v0.50.0.exe
