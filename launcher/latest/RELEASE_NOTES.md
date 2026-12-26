@@ -1,6 +1,5 @@
-# LAN Party Launcher v0.52.1
+# LAN Party Launcher v0.52.2
 
 ## Changes
 
-- Start GeneralsOnline through its own launcher so the client stays current
-- Import PathBuf for the Windows build of the GeneralsOnline launcher lookup
+- Add X-Wing to the XWVM library without replacing unrelated settings (#700)
