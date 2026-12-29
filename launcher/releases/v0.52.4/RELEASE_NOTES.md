@@ -1,0 +1,67 @@
+# LAN Party Launcher v0.52.4
+
+## Changes
+
+- record published browser-game acceptance
+- Put the match status line under the action row (#696)
+- Add a LAN / Internet switch to GameSpy and harden internet joins (#674 #675)
+- Expect the LAN / Internet switch in the Classic GameSpy heading (#674)
+- Keep the Xash join hardening when config.cfg archives other values (#674)
+- Fix the GameSpy internet review findings (#674 #675)
+- Join the checked address and fail closed on Quake III profiles (#674 #675)
+- centre the word tiles tray under the board (#695), checks pending
+- preferred-edition rule for X-Wing XWVM and grid status icons (#704, #697)
+- pulled-out box panel as an editions card; singular version label (#724)
+- bookshelf bays pan by drag, wheel and keys instead of paging (#714)
+- keep the shelf anchor through repacks; pan and bay specs (#714)
+- status glyphs and X-Wing preferred edition specs (#697, #704)
+- Centre the word tiles tray under the board as one bar (#695)
+- WoW item-quality colours for rarity in the desktop app (#723)
+- Refuse only internet joins whose safety settings are not on disk (#674 #675)
+- Mark GameSpy Internet joins so the launcher can refuse unsafe ones (#674 #675)
+- Use hasOwnProperty for the rarity lookup (launcher lib target) (#723)
+- word meanings on click with a hover setting (#688 #722 #677.2), checks pending
+- desktop polish from the 0.49.8 smoke (#677 items 1, 3, 4, 5), checks pending
+- Game Frame columns drawn at 200 px or not at all (#676), checks pending
+- stack Game Frame column contents at 200-260 px (#676)
+- Fix the native DOS / SimCity / Armagetron follow-ups from the R4 reviews (#678)
+- Keep the word tray across both columns below a 900 px match (#695)
+- Find the word meanings switch in settings search (#722)
+- keep word switches on their label's line in chat; fit Night Shift's tagline (#677)
+- Archived count margin; #677/#722 test measurements
+- Move the #678 Library tile fixes to the Library lane
+- take #678 item 9 UI bits from c678 (f9af1d15); tile glyph row layout; type fix; temp probes
+- Let joinKind through the desktop bridge's launch allowlist (#674 #675)
+- stack a narrow DOS card's Play and Browser so the label fits (#678 item 9); notes typing; chip tooltip
+- Keep Night Shift's tagline at the 12px floor; tighter tracking alone fits it (#677)
+- Document where TechNoir uses Proton and where Wine, with the reason for each (#712)
+- stack only the native-first Browser pair (#678 item 9); pan wheel diagnostics
+- Night Shift tagline tracking .02em; Game Frame clip check skips ellipsised names (#677 #676)
+- Put the narrow Game Frame column rules after the base rules they override (#676)
+- Check the Game Frame column cases from the smoke by name (#676)
+- Import the internet join checks into the launcher tests (#674 #675)
+- Age internet server checks on a monotonic clock (#674)
+- Use a fictional Quake III row in the GameSpy internet tests (#675)
+- re-renders no longer pull a panned shelf back to its anchor bay (#714)
+- Place the meaning card from its real containing block (#677.2)
+- Keep the profile's Playing line on one line and name the game, not its cartridge
+- List bot sessions in profile recent matches, newest first and tagged
+- shelf Previous/Next as chevrons so the toolbar keeps one line (#714)
+- Merge build/lp172e-desk-a into release candidate 1
+- Merge build/lp172e-c712 into release candidate 1
+- the Plays-edition chip ends in an ellipsis instead of clipping mid-word (#704)
+- Merge build/lp172e-d3 (GameSpy internet servers, #674 #675) into release candidate 1
+- drop a run-local Playwright config committed by mistake
+- Merge build/lp172e-desk-b (Library, #697 #724 #714 #704) into release candidate 1
+- Fix the #678 review findings: companion precedence, regedit UTF-16, unreadable archives, Armagetron staging and case, enable-guard test (#678)
+- Reopen the last chat and group messages like the iPhone app (#699 #698)
+- Merge build/lp172e-desk-c-ship (#699 last chat, #698 grouping) into release candidate 1
+- Keep a cart's stored state whenever its archives can't be fully read; stricter enable guards; never block launch on a legacy Armagetron import (#678)
+- Float the message toolbar above a grouped continuation, off its text (#698)
+- Merge the #698 grouped-message toolbar fix into release candidate 1
+- Only a complete differing read disables a cart; GOG seeder honours unreachable archives; per-row enable guards; Armagetron import never blocks; missing archives aren't offered for download (#678)
+- Expect the #674 LAN / Internet switch as the GameSpy heading's only buttons
+- Read the Library card's Running state from its #697 glyph in the notices test
+- Cover the game window in the chat-alerts frame tests below the #676 column minimum
+- Merge commit 'fd5f697bd58a285c3193465a255c8ba6230f2be9' into build/lp172e-rc2
+- Audit the #554 avatar queue routes in the desktop admin-route check
